@@ -1,4 +1,5 @@
 # Phantom Swap
+<p align="center"><img src="logo.png" width="256" alt="Phantom-Swap logo"></p>
 
 An Android app that uses external storage as virtual memory (swap file) without requiring root access, helping to reduce app force-closes and enhance multitasking performance.
 
